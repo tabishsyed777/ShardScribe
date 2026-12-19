@@ -11,3 +11,47 @@ The demo joins dawn, awning and ingot into **dawningot**. Edit the fragments arr
 
 ## Verification
 Tests include exhaustive permutation comparisons on 40 seeded four-fragment scenarios, ambiguous assemblies, malformed inputs, and a real CLI invocation from another working directory.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["ShardScribe"]
+    root --> n0["tests/ (2 files): Automated tests"]
+    root --> n1["app.py: Application entrypoint"]
+    root --> n2["example.json: Structured JSON data / confi"]
+    root --> n3["model.py: Python source module"]
+    root --> n4["TEST-RESULTS.md: Documentation"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `ShardScribe` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 8 |
+| **Primary Languages** | Python (4) |
+| **Tests** | Included |
+| **CI / Workflows** | Not configured |
+| **License** | Not specified |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `tests/` | Directory | 2 | Automated test suite |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `app.py` | File | 1 | Application entrypoint |
+| `example.json` | File | 1 | Structured JSON data / config |
+| `model.py` | File | 1 | Python source module |
+| `README.md` | File | 1 | Project documentation |
+| `TEST-RESULTS.md` | File | 1 | Documentation |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Run tests** | `pytest` or `python3 -m unittest discover -s tests` |
